@@ -266,8 +266,7 @@ Copier is in the `dev` dependency group, so there is nothing else to install
 dev container, plain `copier update --defaults` works too).
 Copier merges the template's changes into the project and keeps yours.
 Review them with `git diff`, resolve any conflict markers and commit.
-`CHANGES.rst` and `pode/__init__.py` are never touched by
-updates, and `.copier-answers.yml` must not be edited by hand.
+`CHANGES.rst` and `pode/__init__.py` are never touched by updates, and `.copier-answers.yml` must not be edited by hand.
 
 The `Template update` workflow (`.github/workflows/template-update.yml`) does
 this every Monday and opens a pull request when there is a new template

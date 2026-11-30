@@ -1,5 +1,5 @@
 # Changes here will be overwritten by Copier; NEVER EDIT MANUALLY
-_commit: v0.30.4
+_commit: v0.31.1
 _src_path: gh:GeorgySk/copier-pypackage
 ci_provider: github
 email: skorobogatovgeorgy+github@gmail.com
@@ -11,6 +11,7 @@ project_short_description: Implementation the polygon decomposition algorithm by
     S. and Lumelsky, V., 1998
 project_slug: pode
 python_version: '3.11'
+use_cli: false
 use_devcontainer: true
 use_docker_compose: true
 version: 0.4.6

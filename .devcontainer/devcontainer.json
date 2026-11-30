@@ -4,14 +4,19 @@
   "service": "pode",
   "overrideCommand": true,
   "features": {
-    "ghcr.io/devcontainers/features/common-utils:2": {}
+    "ghcr.io/devcontainers/features/common-utils:2": {},
+    "ghcr.io/devcontainers/features/github-cli:1": {}
   },
   "workspaceFolder": "/opt/pode",
   "onCreateCommand": "bash /opt/pode/.devcontainer/setup_user.sh",
   "remoteUser": "vscode",
   "customizations": {
     "vscode": {
-      "extensions": ["charliermarsh.ruff"]
+      "extensions": [
+        "anthropic.claude-code",
+        "charliermarsh.ruff",
+        "ms-python.python"
+      ]
     }
   }
 }
